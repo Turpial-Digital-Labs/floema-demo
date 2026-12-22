@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo de Floema</title>
+<meta name="description" content="Descarga el demo de Floema para Android y mira qué cambió en cada versión.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232D6A4F' stroke-width='2' stroke-linecap='round'%3E%3Crect width='24' height='24' rx='6' fill='%23F7F2E8' stroke='none'/%3E%3Cpath d='M6 18C6 10 10 6 18 6c0 8-4 12-10 12'/%3E%3Cpath d='M6 18c2-4 5-7 8-8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="download.js" defer></script>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap grid">
+    <div>
+      <p class="mark">Floema</p>
+      <h1>Prueba el demo en tu celular</h1>
+      <p class="lead">Videos cortos para aprender cosas útiles de la casa y el barrio. Desliza, reacciona, comenta y practica.</p>
+
+      <form id="form" class="card" novalidate>
+        <label for="key">Clave</label>
+        <input id="key" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Cuatro palabras" aria-describedby="key-help status">
+        <p id="key-help" class="small">Te la da el equipo de Floema.</p>
+
+        <fieldset>
+          <legend>Tu celular</legend>
+          <label class="opt"><input type="radio" name="apk" value="recent" checked><span><b>Reciente</b> 55 MB. Para la mayoría.</span></label>
+          <label class="opt"><input type="radio" name="apk" value="old"><span><b>Antiguo</b> 43 MB. Si el otro dice “App no instalada”.</span></label>
+        </fieldset>
+
+        <button id="go" type="submit">Descargar para Android</button>
+        <progress id="bar" max="100" value="0" hidden aria-label="Avance de la descarga"></progress>
+        <p id="status" role="status" aria-live="polite"></p>
+        <a id="save" class="save" hidden>Guardar el archivo</a>
+      </form>
+      <noscript><p class="card">Para descargar, activa JavaScript en tu navegador.</p></noscript>
+    </div>
+    <figure>
+      <img src="app.webp" width="720" height="1136" alt="Pantalla de inicio de Floema: Don Jairo, electricista del barrio, explica en un video qué gasta luz en la casa. A la derecha hay botones para reaccionar y comentar.">
+    </figure>
+  </div>
+</header>
+
+<main>
+<section class="wrap" aria-labelledby="t-install">
+  <h2 id="t-install">Cómo instalarlo</h2>
+  <ol class="steps">
+    <li><b>Abre esta página en Chrome.</b> Dentro de WhatsApp la descarga puede fallar. Toca los tres puntos y elige “Abrir en Chrome”.</li>
+    <li><b>Escribe la clave y descarga.</b> Usa wifi si puedes.</li>
+    <li><b>Toca el archivo descargado.</b> Android te pedirá permiso para instalar apps de Chrome. Puedes quitarlo después.</li>
+  </ol>
+  <p class="small">Sirve en Android 7.0 o superior. Todavía no hay versión para iPhone.</p>
+</section>
+
+<section class="band" aria-labelledby="t-now">
+  <div class="wrap">
+    <h2 id="t-now">En qué va</h2>
+    <div class="cols">
+      <div>
+        <h3>Ya lo puedes probar</h3>
+        <ul class="done">
+          <li>Inicio con videos a pantalla completa</li>
+          <li>La primera cápsula completa: Ver, Practicar, Evaluar y Actuar</li>
+          <li>Reacciones, comentarios, etiquetas y perfiles</li>
+          <li>Voz y subtítulos, también sin señal</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Lo que sigue</h3>
+        <ul class="next">
+          <li>Crear tu cuenta y entrar</li>
+          <li>Elegir qué quieres aprender</li>
+          <li>Comentarios y perfiles reales</li>
+          <li>Más cápsulas y videos con personas</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ten en cuenta</h3>
+        <ul class="note">
+          <li>Las publicaciones, los comentarios y las cifras son ejemplos.</li>
+          <li>Lo que escribas no sale de tu celular y se borra al cerrar la app.</li>
+          <li>Dos cápsulas se ven como adelanto y otra solo como portada.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="t-log">
+  <h2 id="t-log">Qué cambió</h2>
+  <article>
+    <h3>Demo con reels <time datetime="2026-12-22">22 de diciembre de 2026</time></h3>
+    <p class="now">Es la versión que descargas hoy.</p>
+    <ul>
+      <li><b>Inicio nuevo.</b> Los videos de las cápsulas se ven a pantalla completa y pasas al siguiente deslizando.</li>
+      <li><b>Red social.</b> Puedes reaccionar, comentar, seguir y ver perfiles.</li>
+      <li><b>Sigue donde ibas.</b> El primer video es la cápsula que tienes pendiente.</li>
+      <li><b>Letra propia.</b> Títulos y textos más fáciles de leer.</li>
+    </ul>
+    <h4>Por mejorar</h4>
+    <ul>
+      <li>La cápsula de Camila todavía muestra el dibujo de Don Jairo.</li>
+      <li>Falta comprobar que los videos se muevan bien en celulares sencillos.</li>
+    </ul>
+  </article>
+  <article>
+    <h3>Primer prototipo <time datetime="2026-12-21">21 de diciembre de 2026</time></h3>
+    <p class="small">Prueba interna, sin descarga.</p>
+    <ul>
+      <li>Rutas y primera cápsula con sus cuatro momentos.</li>
+      <li>Don Jairo animado, con voz y subtítulos.</li>
+      <li>Insignias y avance.</li>
+    </ul>
+  </article>
+</section>
+</main>
+
+<footer><div class="wrap"><p>Floema es un proyecto de Fundación Praxüs y Turpial Digital Labs. Versión de prueba: no la publiques ni compartas la clave.</p></div></footer>
+</body>
+</html>

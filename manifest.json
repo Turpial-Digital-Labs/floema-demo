@@ -1,0 +1,29 @@
+{
+  "salt": "z3r3TmDAhh2qG17Zz84WvA==",
+  "iterations": 1000000,
+  "chunk": 4194304,
+  "check": {
+    "iv": "mk5+tT8Cx/DAEod7",
+    "data": "NTh6dvUHUbVLRXelvSy4EF+y5T0ijQ=="
+  },
+  "files": {
+    "recent": {
+      "file": "files/recent.bin",
+      "name": "floema-demo.apk",
+      "prefix": "cOZSbe/Ykh0=",
+      "chunks": 14,
+      "size": 55064003,
+      "encryptedSize": 55064227,
+      "sha256": "639863c9fb49f44a3738ad16042df98aec50f64c46c12bb73cac2c4e27960b7d"
+    },
+    "old": {
+      "file": "files/old.bin",
+      "name": "floema-demo-antiguos.apk",
+      "prefix": "amDocqexeNs=",
+      "chunks": 11,
+      "size": 43339787,
+      "encryptedSize": 43339963,
+      "sha256": "806485c3dc38afe32042c438f04ee42422fb25e777e0a53e6c71f7324125111b"
+    }
+  }
+}
